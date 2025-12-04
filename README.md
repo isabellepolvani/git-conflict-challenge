@@ -1,1 +1,1 @@
-# git-conflict-challenge
+# je n'aime pas les conflits

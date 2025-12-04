@@ -1,1 +1,1 @@
-# git-conflict-challenge
+# je gère les conflits
